@@ -1,3 +1,9 @@
+## [0.1.7](https://github.com/nhonn/react-native-watermelondb/compare/v0.1.6...v0.1.7) (2026-12-20)
+
+### 📚 Documentation
+
+* **readme:** added an FAQ, a one-line summary and npm keywords ([430598a](https://github.com/nhonn/react-native-watermelondb/commit/430598a9545cb1345dd2252c6476c7f4572520ff))
+
 ## [0.1.6](https://github.com/nhonn/react-native-watermelondb/compare/v0.1.5...v0.1.6) (2026-11-10)
 
 ### 🐛 Bug Fixes
