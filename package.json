@@ -25,7 +25,19 @@
   },
   "keywords": [
     "react-native",
-    "react-native-watermelondb"
+    "react-native-watermelondb",
+    "watermelondb",
+    "sqlite",
+    "jsi",
+    "nitro-modules",
+    "offline-first",
+    "database",
+    "orm",
+    "reactive",
+    "ios",
+    "android",
+    "typescript",
+    "new-architecture"
   ],
   "files": [
     "src",
